@@ -1,0 +1,117 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0d0f1a;
+  color: #fff;
+  line-height: 1.6;
+}
+
+/* Navbar */
+header {
+  padding: 20px 8%;
+  background: transparent;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #ddd;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #aaa;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover {
+  color: #ff67c4;
+}
+
+.lang-switch {
+  border: 1px solid #444;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 100px 8%;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.gradient-text {
+  font-size: 64px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #ff4cc7, #9d6bff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.hero-left p {
+  margin: 20px 0;
+  font-size: 16px;
+  color: #ccc;
+}
+
+.hero-left .blue {
+  color: #3fbfff;
+}
+
+.btn-gradient {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #fff;
+  background: linear-gradient(90deg, #00f0ff, #ff00c8);
+  box-shadow: 0 0 15px rgba(255, 0, 200, 0.5);
+  transition: 0.3s;
+}
+
+.btn-gradient:hover {
+  opacity: 0.85;
+}
+
+/* Hero Right */
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-right img {
+  width: 350px;
+  border-radius: 10px;
+}
